@@ -5,6 +5,7 @@ service tee-supplicant /vendor/bin/tee-supplicant
     group system secure_element nfc
     capabilities SYS_RAWIO
     disabled
+    seclabel u:r:recovery:s0
 
 
 on fs
@@ -31,3 +32,4 @@ on fs
     mkdir /mnt/vendor/persist/fdsd 0755 system system
     setprop vendor.teefs_state ready
     setprop ro.hardware.gatekeeper mitee
+    
