@@ -3,6 +3,8 @@ service miteelog /vendor/bin/miteelog
     user system
     group system
     disabled
+    oneshot
+    seclabel u:r:recovery:s0
 
 on post-fs
     mkdir /tmp/mitee 0755 system system

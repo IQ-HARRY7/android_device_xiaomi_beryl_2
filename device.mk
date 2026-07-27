@@ -28,8 +28,8 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Health
 PRODUCT_PACKAGES += \
-    android.hardware.health-service.mediatek \
-    android.hardware.health-service.mediatek-recovery
+    android.hardware.health@2.1-impl \
+    android.hardware.health@2.1-service
 
 # Boot control, Kernel prebuilts
 PRODUCT_PACKAGES += \

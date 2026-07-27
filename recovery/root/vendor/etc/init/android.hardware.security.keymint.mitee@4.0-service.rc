@@ -3,5 +3,3 @@ service vendor.keymint-mitee /vendor/bin/hw/android.hardware.security.keymint@4.
     user system
     group system drmrpc
     seclabel u:r:recovery:s0
-    disabled
-    oneshot
