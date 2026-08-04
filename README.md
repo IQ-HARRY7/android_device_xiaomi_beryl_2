@@ -1,5 +1,4 @@
-# TEMP - Temporary branch/secondary test branch.
-# Android device tree for Redmi beryl (beryl)
+# MASTER 💥💫🎉 - ALWAYS READY TO ROLLBACK ✌️
 
 ```
 #
